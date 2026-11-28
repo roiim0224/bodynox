@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:02:52+09:00",
+  "updatedAt": "2026-11-29T01:44:03+09:00",
   "sample": false,
   "branches": [
     {
@@ -17,16 +17,6 @@
       "status": "ok",
       "error": null,
       "classes": [
-        {
-          "date": "2026-11-28",
-          "start": "10:00",
-          "end": "10:50",
-          "title": "그룹수업",
-          "instructor": "차민정",
-          "capacity": 5,
-          "booked": 5,
-          "status": "full"
-        },
         {
           "date": "2026-11-29",
           "start": "10:00",
