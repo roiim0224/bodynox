@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:50:35+09:00",
+  "updatedAt": "2026-11-30T08:51:29+09:00",
   "sample": false,
   "branches": [
     {
@@ -134,7 +134,7 @@
           "title": "그룹수업",
           "instructor": "이영아",
           "capacity": 5,
-          "booked": 2,
+          "booked": 3,
           "status": "confirmed"
         },
         {
@@ -584,8 +584,8 @@
           "title": "그룹수업",
           "instructor": "이영아",
           "capacity": 5,
-          "booked": 4,
-          "status": "confirmed"
+          "booked": 5,
+          "status": "full"
         },
         {
           "date": "2026-12-04",
