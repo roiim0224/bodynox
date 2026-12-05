@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:51:35+09:00",
+  "updatedAt": "2026-12-05T11:21:43+09:00",
   "sample": false,
   "branches": [
     {
@@ -24,8 +24,8 @@
           "title": "그룹수업",
           "instructor": "차민정",
           "capacity": 5,
-          "booked": 3,
-          "status": "confirmed"
+          "booked": 5,
+          "status": "full"
         },
         {
           "date": "2026-12-05",
