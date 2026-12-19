@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:43:25+09:00",
+  "updatedAt": "2026-12-20T01:46:58+09:00",
   "sample": false,
   "branches": [
     {
@@ -18,24 +18,14 @@
       "error": null,
       "classes": [
         {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "10:50",
-          "title": "그룹수업",
-          "instructor": "차민정",
-          "capacity": 5,
-          "booked": 5,
-          "status": "full"
-        },
-        {
           "date": "2026-12-20",
           "start": "10:00",
           "end": "10:50",
           "title": "그룹수업",
           "instructor": "이지영",
           "capacity": 5,
-          "booked": 5,
-          "status": "full"
+          "booked": 3,
+          "status": "confirmed"
         }
       ]
     },
