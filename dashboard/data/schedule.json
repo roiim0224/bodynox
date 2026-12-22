@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:50:37+09:00",
+  "updatedAt": "2026-12-23T06:22:37+09:00",
   "sample": false,
   "branches": [
     {
@@ -184,7 +184,7 @@
           "title": "그룹수업",
           "instructor": "Doris",
           "capacity": 5,
-          "booked": 4,
+          "booked": 3,
           "status": "confirmed"
         },
         {
