@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:22:37+09:00",
+  "updatedAt": "2026-12-23T11:01:19+09:00",
   "sample": false,
   "branches": [
     {
@@ -34,7 +34,7 @@
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 3,
+          "booked": 4,
           "status": "confirmed"
         },
         {
@@ -184,7 +184,7 @@
           "title": "그룹수업",
           "instructor": "Doris",
           "capacity": 5,
-          "booked": 3,
+          "booked": 2,
           "status": "confirmed"
         },
         {
@@ -234,8 +234,8 @@
           "title": "그룹수업",
           "instructor": "김주아",
           "capacity": 5,
-          "booked": 5,
-          "status": "full"
+          "booked": 4,
+          "status": "confirmed"
         },
         {
           "date": "2026-12-24",
