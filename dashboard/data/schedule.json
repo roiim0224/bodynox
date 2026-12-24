@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:43:32+09:00",
+  "updatedAt": "2026-12-24T14:30:41+09:00",
   "sample": false,
   "branches": [
     {
@@ -164,7 +164,7 @@
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 2,
+          "booked": 3,
           "status": "confirmed"
         },
         {
