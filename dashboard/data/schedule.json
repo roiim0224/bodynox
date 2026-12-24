@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:30:41+09:00",
+  "updatedAt": "2026-12-24T22:32:17+09:00",
   "sample": false,
   "branches": [
     {
@@ -119,6 +119,16 @@
         },
         {
           "date": "2026-12-24",
+          "start": "14:00",
+          "end": "14:50",
+          "title": "개인수업",
+          "instructor": "채수진",
+          "capacity": 1,
+          "booked": 1,
+          "status": "full"
+        },
+        {
+          "date": "2026-12-24",
           "start": "15:30",
           "end": "16:20",
           "title": "개인수업",
@@ -139,23 +149,13 @@
         },
         {
           "date": "2026-12-24",
-          "start": "18:40",
-          "end": "19:30",
-          "title": "그룹수업",
-          "instructor": "이지원",
-          "capacity": 5,
-          "booked": 0,
-          "status": "confirmed"
-        },
-        {
-          "date": "2026-12-24",
           "start": "19:00",
           "end": "19:50",
           "title": "그룹수업",
           "instructor": "김주아",
           "capacity": 5,
-          "booked": 3,
-          "status": "confirmed"
+          "booked": 5,
+          "status": "full"
         },
         {
           "date": "2026-12-24",
@@ -164,8 +164,8 @@
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 3,
-          "status": "confirmed"
+          "booked": 5,
+          "status": "full"
         },
         {
           "date": "2026-12-26",
