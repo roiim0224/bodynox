@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:34:26+09:00",
+  "updatedAt": "2026-12-29T18:17:30+09:00",
   "sample": false,
   "branches": [
     {
@@ -54,7 +54,7 @@
           "title": "그룹수업",
           "instructor": "김주아",
           "capacity": 5,
-          "booked": 2,
+          "booked": 4,
           "status": "confirmed"
         },
         {
@@ -119,6 +119,16 @@
         },
         {
           "date": "2026-12-29",
+          "start": "17:40",
+          "end": "18:30",
+          "title": "개인수업",
+          "instructor": "이지원",
+          "capacity": 1,
+          "booked": 1,
+          "status": "full"
+        },
+        {
+          "date": "2026-12-29",
           "start": "18:00",
           "end": "18:50",
           "title": "개인수업",
@@ -164,8 +174,8 @@
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 4,
-          "status": "confirmed"
+          "booked": 5,
+          "status": "full"
         },
         {
           "date": "2026-12-29",
@@ -181,11 +191,31 @@
           "date": "2026-12-30",
           "start": "10:00",
           "end": "10:50",
+          "title": "개인수업",
+          "instructor": "송슬기",
+          "capacity": 1,
+          "booked": 1,
+          "status": "full"
+        },
+        {
+          "date": "2026-12-30",
+          "start": "10:00",
+          "end": "10:50",
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 3,
+          "booked": 2,
           "status": "confirmed"
+        },
+        {
+          "date": "2026-12-30",
+          "start": "10:00",
+          "end": "10:50",
+          "title": "개인수업",
+          "instructor": "차민정",
+          "capacity": 1,
+          "booked": 1,
+          "status": "full"
         },
         {
           "date": "2026-12-30",
@@ -219,16 +249,6 @@
         },
         {
           "date": "2026-12-30",
-          "start": "13:00",
-          "end": "13:50",
-          "title": "개인수업",
-          "instructor": "차민정",
-          "capacity": 1,
-          "booked": 1,
-          "status": "full"
-        },
-        {
-          "date": "2026-12-30",
           "start": "18:00",
           "end": "18:50",
           "title": "개인수업",
@@ -254,7 +274,7 @@
           "title": "그룹수업",
           "instructor": "유정민",
           "capacity": 5,
-          "booked": 2,
+          "booked": 1,
           "status": "confirmed"
         },
         {
@@ -274,7 +294,7 @@
           "title": "그룹수업",
           "instructor": "유정민",
           "capacity": 5,
-          "booked": 3,
+          "booked": 1,
           "status": "confirmed"
         },
         {
@@ -414,7 +434,7 @@
           "title": "그룹수업",
           "instructor": "이지원",
           "capacity": 5,
-          "booked": 3,
+          "booked": 4,
           "status": "confirmed"
         },
         {
@@ -424,7 +444,7 @@
           "title": "그룹수업",
           "instructor": "김주아",
           "capacity": 5,
-          "booked": 4,
+          "booked": 2,
           "status": "confirmed"
         },
         {
